@@ -3,5 +3,5 @@
 ##
 # Define the version
 module GithubStats
-  VERSION = '4.0.1'
+  VERSION = Gem.loaded_specs['githubstats']&.version&.to_s || '0.0.0.dev'
 end

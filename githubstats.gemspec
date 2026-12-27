@@ -4,7 +4,7 @@ require 'githubstats/version'
 
 Gem::Specification.new do |s|
   s.name        = 'githubstats'
-  s.version     = GithubStats::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', GithubStats::VERSION).delete_prefix('v')
   s.required_ruby_version = '>= 2.6.0'
 
   s.summary     = 'Present Github contributions stats in a consumable format'
