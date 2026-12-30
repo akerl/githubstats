@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
   s.executables = ['githubstats']
 
   s.add_dependency 'basiccache', '~> 1.0.0'
-  s.add_dependency 'nokogiri', '>= 1.15.3', '< 1.20.0'
+  s.add_dependency 'nokogiri', '>= 1.15.3', '< 1.21.0'
 
   s.add_development_dependency 'goodcop', '~> 0.9.9'
   s.add_development_dependency 'timecop', '~> 0.9.6'
